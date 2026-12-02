@@ -20,7 +20,11 @@ This repository documents my practical learning in cybersecurity through hands-o
 
 ## Projects
 
-Projects will be added as they are completed.
+### 01. [Botium Toys – Internal Security Audit](./01-botium-toys-security-audit)
+
+Simulated internal security audit focused on risk assessment, security controls, compliance, and mitigation strategies.
+
+**Frameworks and standards:** NIST CSF, PCI DSS, GDPR, and SOC.
 
 ## Certification
 
