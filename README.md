@@ -26,6 +26,12 @@ Simulated internal security audit focused on risk assessment, security controls,
 
 **Frameworks and standards:** NIST CSF, PCI DSS, GDPR, and SOC.
 
+### 02. [Network Traffic Analysis](./02-network-traffic-analysis)
+
+Investigation of a simulated DNS service disruption through tcpdump log analysis, assessment of potential root causes, and proposed incident resolution steps.
+
+**Skills:** Network Traffic Analysis, TCP/IP, DNS, UDP, ICMP, Incident Investigation, and tcpdump.
+
 ## Certification
 
 Google Cybersecurity Professional Certificate — In progress.
