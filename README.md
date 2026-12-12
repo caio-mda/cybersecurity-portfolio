@@ -44,6 +44,12 @@ Investigation of a simulated brute-force attack involving unauthorized administr
 
 **Skills:** Network Traffic Analysis, tcpdump, DNS, TCP/IP, HTTP, Incident Response, MFA, and OS Hardening.
 
+### 05. [Network Hardening and Risk Assessment](./05-network-hardening-assessment)
+
+Security risk assessment of a simulated data breach, focused on identifying vulnerabilities and recommending network hardening measures to prevent future security incidents.
+
+**Skills:** Risk Assessment, Network Hardening, Access Control, MFA, Firewall Rules, and Defense in Depth.
+
 ## Certification
 
 Google Cybersecurity Professional Certificate — In progress.
