@@ -50,6 +50,12 @@ Security risk assessment of a simulated data breach, focused on identifying vuln
 
 **Skills:** Risk Assessment, Network Hardening, Access Control, MFA, Firewall Rules, and Defense in Depth.
 
+### 06. [NIST CSF Incident Response – ICMP Flood](./06-nist-csf-incident-response)
+
+Analysis of a simulated ICMP Flood attack, assessment of its impact on network availability, and development of an incident response strategy using the NIST Cybersecurity Framework.
+
+**Skills:** NIST CSF, Incident Response, Risk Assessment, DoS Attack Analysis, Network Security, and IDS/IPS.
+
 ## Certification
 
 Google Cybersecurity Professional Certificate — In progress.
