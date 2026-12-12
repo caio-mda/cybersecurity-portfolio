@@ -38,6 +38,12 @@ Investigation of a simulated TCP SYN Flood attack using Wireshark logs, identifi
 
 **Skills:** Network Traffic Analysis, Wireshark, TCP/IP, DoS Attack Identification, and Incident Response.
 
+### 04. [Brute-Force Attack and Malware Redirection](./04-brute-force-attack-analysis)
+
+Investigation of a simulated brute-force attack involving unauthorized administrative access, malicious website modification, and malware redirection through tcpdump traffic analysis.
+
+**Skills:** Network Traffic Analysis, tcpdump, DNS, TCP/IP, HTTP, Incident Response, MFA, and OS Hardening.
+
 ## Certification
 
 Google Cybersecurity Professional Certificate — In progress.
