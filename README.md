@@ -32,6 +32,12 @@ Investigation of a simulated DNS service disruption through tcpdump log analysis
 
 **Skills:** Network Traffic Analysis, TCP/IP, DNS, UDP, ICMP, Incident Investigation, and tcpdump.
 
+### 03. [Network Attack Analysis – TCP SYN Flood](./03-network-attack-analysis)
+
+Investigation of a simulated TCP SYN Flood attack using Wireshark logs, identification of suspicious traffic, assessment of service disruption, and recommendations for incident mitigation and prevention.
+
+**Skills:** Network Traffic Analysis, Wireshark, TCP/IP, DoS Attack Identification, and Incident Response.
+
 ## Certification
 
 Google Cybersecurity Professional Certificate — In progress.
