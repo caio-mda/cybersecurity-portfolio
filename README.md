@@ -56,6 +56,12 @@ Analysis of a simulated ICMP Flood attack, assessment of its impact on network a
 
 **Skills:** NIST CSF, Incident Response, Risk Assessment, DoS Attack Analysis, Network Security, and IDS/IPS.
 
+### 07. [File Permissions in Linux](./07-linux-file-permissions)
+
+Reviewed and updated file and directory permissions in a simulated Linux environment to enforce the principle of least privilege.
+
+**Skills:** Linux file permissions, `ls -la`, symbolic `chmod`, least privilege.
+
 ## Certification
 
 Google Cybersecurity Professional Certificate — In progress.
