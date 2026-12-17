@@ -62,6 +62,12 @@ Reviewed and updated file and directory permissions in a simulated Linux environ
 
 **Skills:** Linux file permissions, `ls -la`, symbolic `chmod`, least privilege.
 
+### 08. [Apply Filters to SQL Queries](./08-sql-query-filters)
+
+Used SQL to investigate suspicious login activity and identify which employee computers needed security updates in a simulated organization.
+
+**Skills:** SQL, MariaDB, login log analysis, logical operators, and pattern matching.
+
 ## Certification
 
 Google Cybersecurity Professional Certificate — In progress.
