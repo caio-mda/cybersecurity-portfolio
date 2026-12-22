@@ -68,11 +68,11 @@ Used SQL to investigate suspicious login activity and identify which employee co
 
 **Skills:** SQL, MariaDB, login log analysis, logical operators, and pattern matching.
 
-**### 09. [Bank Cybersecurity Risk Assessment](./09-bank-cybersecurity-risk-assessment)
+### 09. [Bank Cybersecurity Risk Assessment](./09-bank-cybersecurity-risk-assessment)
 
 Scored and prioritized five risks for a simulated commercial bank and recommended mitigations for the highest-priority findings.
 
-**Skills:** Risk assessment, risk prioritization, and mitigation planning.**
+**Skills:** Risk assessment, risk prioritization, and mitigation planning.
 
 ## Certification
 
