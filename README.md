@@ -74,6 +74,12 @@ Scored and prioritized five risks for a simulated commercial bank and recommende
 
 **Skills:** Risk assessment, risk prioritization, and mitigation planning.
 
+### 10. [Payroll Access Control Investigation](./10-payroll-access-control-investigation/)
+
+Investigated a suspicious payroll entry by comparing event logs with an employee directory, then recommended offboarding controls and role-based access.
+
+**Skills:** Log analysis, access control, least privilege, and RBAC.
+
 ## Certification
 
 Google Cybersecurity Professional Certificate — In progress.
