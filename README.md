@@ -86,6 +86,12 @@ Assessed and prioritized three risks for a publicly exposed MySQL server in a si
 
 **Skills:** Vulnerability assessment, risk prioritization, access control, and mitigation planning.
 
+### 12. [Sneaker Marketplace Threat Model (PASTA)](./12-sneaker-marketplace-threat-model/)
+
+Applied PASTA to a fictional sneaker marketplace before launch, using the product search data flow to prioritize risks and recommend security controls.
+
+**Skills:** Threat modeling, data flow analysis, risk prioritization, and mitigation planning.
+
 ## Certification
 
 Google Cybersecurity Professional Certificate — In progress.
