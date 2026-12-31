@@ -80,6 +80,12 @@ Investigated a suspicious payroll entry by comparing event logs with an employee
 
 **Skills:** Log analysis, access control, least privilege, and RBAC.
 
+### 11. [MySQL Vulnerability Assessment](./11-mysql-vulnerability-assessment/)
+
+Assessed and prioritized three risks for a publicly exposed MySQL server in a simulated e-commerce environment, then recommended controls to restrict database access.
+
+**Skills:** Vulnerability assessment, risk prioritization, access control, and mitigation planning.
+
 ## Certification
 
 Google Cybersecurity Professional Certificate — In progress.
